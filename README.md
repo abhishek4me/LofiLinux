@@ -25,3 +25,4 @@ To add **LoFiGlow Clock** to the applications menu, run `./install.sh`. The app 
 - The clock uses your system's local time and a 12-hour display.
 - Track details come from MPRIS over the desktop session's D-Bus. A player may need to be open for its track to appear.
 # LofiLinux
+# LofiLinux
